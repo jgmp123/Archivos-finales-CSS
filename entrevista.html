@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Arte</title>
+    <link rel="stylesheet" href="stylentrevista.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#art">MY ART</a></li>
+                <li><a href="#about">ABOUT</a></li>
+                <li><a href="#contact">CONTACT ME</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="galeria" id="art">
+            <div class="columna">
+                <img src="imgs/image1.jpg" alt="Imagen 1">
+                <img src="imgs/image3.jpg" alt="Imagen 3">
+                <img src="imgs/image4.jpg" alt="Imagen 4">
+            </div>
+            <div class="columna">
+                <img src="imgs/image2.jpg" alt="Imagen 2">
+                <img src="imgs/image5.jpg" alt="Imagen 5">
+            </div>
+        </section>
+
+        <section class="informacion" id="about">
+            <h2>About</h2>
+            <img src="imgs/bosch.jpeg" alt="Retrato del artista">
+            <p>
+                Desde pequeño siempre sentí una atracción muy fuerte por el arte, aunque al principio no supiera explicarlo con palabras. Mis primeros dibujos nacieron de forma espontánea, llenando espacios con líneas, formas y colores que reflejaban mi manera de ver el mundo. Con el paso del tiempo, esa curiosidad se convirtió en una auténtica vocación. Cada obra que realizo recoge emociones, recuerdos y vivencias personales. Encuentro inspiración en las personas, en los lugares que descubro y en los momentos que dejan huella. Para mí, crear arte es una forma de expresión y también una manera de conectar con los demás a través de sensaciones compartidas.
+            </p>
+        </section>
+
+        <section class="contacto" id="contact">
+            <h3>No dudes en contactarme!</h3>
+            <form action="#" method="POST">
+                <div class="campo">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+
+                <div class="campo">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div class="campo">
+                    <label for="mensaje">Message</label>
+                    <input type="text" id="mensaje" name="mensaje" required>
+                </div>
+
+                <button type="submit">Send</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>Made by jgmzpn</p>
+    </footer>
+
+</body>
+</html>
